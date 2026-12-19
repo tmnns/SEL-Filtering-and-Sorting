@@ -4267,11 +4267,6 @@
                 "direction": "asc"
               },
               {
-                "__if": "services and inputs.sorting.language == default and !inputs.languages includes English or !services and inputs.sortingP2P.language == default and !inputs.languages includes English",
-                "key": "language",
-                "direction": "desc"
-              },
-              {
                 "__if": "services and inputs.sorting.subtitle == default and !inputs.subtitles includes English or !services and inputs.sortingP2P.subtitle == default and !inputs.subtitles includes English",
                 "key": "subtitle",
                 "direction": "desc"
@@ -4287,7 +4282,6 @@
                 "direction": "desc"
               },
               {
-                "__if": "services and inputs.sorting.language == default and inputs.languages includes English or !services and inputs.sortingP2P.language == default and inputs.languages includes English",
                 "key": "language",
                 "direction": "desc"
               },
@@ -4362,11 +4356,6 @@
               "direction": "desc"
             },
             {
-              "__if": "inputs.sorting.language == default and !inputs.languages includes English",
-              "key": "language",
-              "direction": "desc"
-            },
-            {
               "__if": "inputs.sorting.subtitle == default and !inputs.languages includes English",
               "key": "subtitle",
               "direction": "desc"
@@ -4386,7 +4375,6 @@
               "direction": "desc"
             },
             {
-              "__if": "inputs.sorting.language == default and inputs.languages includes English",
               "key": "language",
               "direction": "desc"
             },
