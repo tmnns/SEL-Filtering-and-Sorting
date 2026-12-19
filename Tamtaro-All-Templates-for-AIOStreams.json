@@ -5194,10 +5194,15 @@
                 "name": "ENS",
                 "timeout": "{{inputs.includeAddon.timeout}}",
                 "mediaTypes": [],
-                "services": [
-                  "easynews"
-                ],
-                "aiostreamsAuth": "",
+                "services": [{
+                  "__switch": "services.aiostreams",
+                  "cases": {
+                    "true": "aiostreams",
+                    "false": "easynews"
+                  },
+                  "default": "easynews"
+                }],
+                "aiostreamsAuth": "{{services.aiostreams.aiostreamsAuth}}",
                 "paginate": true,
                 "useMultipleInstances": false,
                 "apiVersion": "3.0"
