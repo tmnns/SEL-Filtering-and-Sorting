@@ -3504,7 +3504,7 @@
         },
         {
           "__if": "inputs.LanguagePassthrough.language != none and !inputs.LanguagePassthrough.languagePin and !inputs.LanguagePassthrough.languageAnimeOnly",
-          "expression": "/*Top {{inputs.LanguagePassthrough.languageAmount}} {{inputs.LanguagePassthrough.language}} Passthrough*/ passthrough(slice(language(merge(cached(streams), type(streams, 'p2p','http','usenet','stremio-usenet')), '{{inputs.LanguagePassthrough.language}}'), 0, {{inputs.LanguagePassthrough.languageAmount}}), 'excluded')",
+          "expression": "/*Top {{inputs.LanguagePassthrough.languageAmount}} {{inputs.LanguagePassthrough.language}} Passthrough*/ passthrough(slice(language(merge(cached(streams), type(streams, 'p2p','http','usenet','stremio-usenet')), '{{inputs.LanguagePassthrough.language}}', 'Portuguese'), 0, {{inputs.LanguagePassthrough.languageAmount}}), 'excluded')",
           "enabled": true
         },
         {
@@ -3539,7 +3539,7 @@
         },
         {
           "__if": "inputs.LanguagePassthrough.subLanguage != none and !inputs.LanguagePassthrough.subLanguagePin and !inputs.LanguagePassthrough.subLanguageAnimeOnly",
-          "expression": "/*Top {{inputs.LanguagePassthrough.subLanguageAmount}} {{inputs.LanguagePassthrough.subLanguage}} Subtitle Passthrough*/ passthrough(slice(subtitles(merge(cached(streams), type(streams, 'p2p','http','usenet','stremio-usenet')), '{{inputs.LanguagePassthrough.subLanguage}}'), 0, {{inputs.LanguagePassthrough.subLanguageAmount}}), 'excluded')",
+          "expression": "/*Top {{inputs.LanguagePassthrough.subLanguageAmount}} {{inputs.LanguagePassthrough.subLanguage}} Subtitle Passthrough*/ passthrough(slice(subtitles(merge(cached(streams), type(streams, 'p2p','http','usenet','stremio-usenet')), '{{inputs.LanguagePassthrough.subLanguage}}', 'Portuguese'), 0, {{inputs.LanguagePassthrough.subLanguageAmount}}), 'excluded')",
           "enabled": true
         },
         {
@@ -3740,12 +3740,12 @@
       "includedStreamExpressions": [
         {
           "__if": "inputs.LanguagePassthrough.language != none",
-          "expression": "/*{{inputs.LanguagePassthrough.language}} Language Passthrough*/ passthrough(language(streams, '{{inputs.LanguagePassthrough.language}}'), 'language')",
+          "expression": "/*{{inputs.LanguagePassthrough.language}} Language Passthrough*/ passthrough(language(streams, '{{inputs.LanguagePassthrough.language}}', 'Portuguese'), 'language')",
           "enabled": true
         },
         {
           "__if": "inputs.LanguagePassthrough.subLanguage != none",
-          "expression": "/*{{inputs.LanguagePassthrough.subLanguage}} Subtitle Language Passthrough*/ passthrough(subtitles(streams, '{{inputs.LanguagePassthrough.subLanguage}}'), 'language')",
+          "expression": "/*{{inputs.LanguagePassthrough.subLanguage}} Subtitle Language Passthrough*/ passthrough(subtitles(streams, '{{inputs.LanguagePassthrough.subLanguage}}', 'Portuguese'), 'language')",
           "enabled": true
         },
         {
