@@ -5651,7 +5651,7 @@
         ],
         "allowCrossType": true,
         "maxAttempts": 5,
-        "parallel": 2,
+        "parallel": 1,
         "position": "beforeLimiting",
         "includeExternalFailover": true,
         "sameReleaseLimit": 2,
