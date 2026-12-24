@@ -5394,10 +5394,6 @@
           "Subs": "purple"
         }
       },
-      "catalogModifications": {
-        "__if": "inputs.addonPreset == default",
-        "__value": []
-      },
       "mergedCatalogs": {
         "__if": "inputs.addonPreset == default",
         "__value": []
