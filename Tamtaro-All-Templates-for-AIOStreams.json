@@ -5422,7 +5422,7 @@
         "precacheFailover": false
       },
       "serviceWrap": {
-        "enabled": false,
+        "enabled": true,
         "reconfigureService": false
       },
       "remuxDb": {
