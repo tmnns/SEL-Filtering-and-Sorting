@@ -4964,7 +4964,9 @@
                 "name": "Library",
                 "timeout": "{{inputs.includeAddon.timeout}}",
                 "resources": [
-                  "stream"
+                  "stream",
+                  "catalog",
+                  "meta"
                 ],
                 "mediaTypes": [],
                 "showRefreshActions": [
@@ -5305,7 +5307,10 @@
                 "manifestUrl": "{{inputs.includeAddon.httpAddonsPenguPlay}}",
                 "timeout": "{{inputs.includeAddon.timeout}}",
                 "resources": [
-                  "stream"
+                  "stream",
+                  "subtitles",
+                  "meta",
+                  "catalog"
                 ],
                 "mediaTypes": []
               },
@@ -5320,7 +5325,10 @@
                 "name": "yastream",
                 "timeout": "{{inputs.includeAddon.timeout}}",
                 "resources": [
-                  "stream"
+                  "stream",
+                  "subtitles",
+                  "meta",
+                  "catalog"
                 ],
                 "kisskhCatalogs": [
                   "kisskh.series.Korean",
